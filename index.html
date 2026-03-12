@@ -1,0 +1,178 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww28300\viewh17700\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html>\
+<head>\
+<title>Important Question for Andrija \uc0\u10084 \u65039 </title>\
+\
+<style>\
+\
+body\{\
+margin:0;\
+font-family:Arial, sans-serif;\
+text-align:center;\
+background:linear-gradient(135deg,#ffb6d9,#ffd6f0);\
+overflow:hidden;\
+color:#333;\
+\}\
+\
+.container\{\
+margin-top:80px;\
+padding:20px;\
+\}\
+\
+h1\{\
+font-size:40px;\
+\}\
+\
+h2\{\
+font-size:28px;\
+\}\
+\
+img\{\
+width:280px;\
+border-radius:20px;\
+margin:20px;\
+box-shadow:0 10px 20px rgba(0,0,0,0.2);\
+\}\
+\
+button\{\
+font-size:22px;\
+padding:15px 30px;\
+margin:15px;\
+border:none;\
+border-radius:12px;\
+cursor:pointer;\
+transition:0.2s;\
+\}\
+\
+#yes\{\
+background:#ff4d88;\
+color:white;\
+\}\
+\
+#yes:hover\{\
+transform:scale(1.1);\
+\}\
+\
+#no\{\
+background:#888;\
+position:absolute;\
+\}\
+\
+.heart\{\
+position:fixed;\
+top:-10px;\
+font-size:20px;\
+animation:fall linear infinite;\
+\}\
+\
+@keyframes fall\{\
+0%\{\
+transform:translateY(-10px);\
+\}\
+100%\{\
+transform:translateY(110vh);\
+\}\
+\}\
+\
+</style>\
+\
+</head>\
+\
+<body>\
+\
+<div class="container">\
+\
+<h1>Hi Andrija \uc0\u55357 \u56847 </h1>\
+\
+<h2>Arany has a very important question...</h2>\
+\
+<img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">\
+\
+<h2>Will you go to the restaurant with me next week? \uc0\u55356 \u57181 \u10084 \u65039 </h2>\
+\
+<button id="yes" onclick="yesAnswer()">YES obviously \uc0\u55357 \u56846 </button>\
+<button id="no">No</button>\
+\
+</div>\
+\
+<script>\
+\
+const noButton = document.getElementById("no");\
+\
+noButton.addEventListener("mouseover", moveButton);\
+noButton.addEventListener("click", moveButton);\
+\
+function moveButton()\{\
+const x = Math.random() * (window.innerWidth - 100);\
+const y = Math.random() * (window.innerHeight - 50);\
+\
+noButton.style.left = x + "px";\
+noButton.style.top = y + "px";\
+\}\
+\
+function yesAnswer()\{\
+\
+document.body.innerHTML = `\
+\
+<h1 style="margin-top:120px;font-size:50px;">HE SAID YES \uc0\u55356 \u57225 </h1>\
+\
+<h2>Arany and Andrija are going on a restaurant date \uc0\u55356 \u57181 \u10084 \u65039 </h2>\
+\
+<img src="https://media.giphy.com/media/5GoVLqeAOo6PK/giphy.gif">\
+\
+<p style="font-size:22px;">Prepare for good food, great vibes, and Arany stealing fries \uc0\u55357 \u56847 </p>\
+\
+`;\
+\
+createHearts();\
+\}\
+\
+function createHearts()\{\
+\
+for(let i=0;i<50;i++)\{\
+\
+let heart=document.createElement("div");\
+heart.classList.add("heart");\
+\
+heart.innerHTML="\uc0\u55357 \u56470 ";\
+\
+heart.style.left=Math.random()*100+"vw";\
+heart.style.animationDuration=(Math.random()*3+2)+"s";\
+\
+document.body.appendChild(heart);\
+\
+\}\
+\
+\}\
+\
+function backgroundHearts()\{\
+\
+for(let i=0;i<25;i++)\{\
+\
+let heart=document.createElement("div");\
+heart.classList.add("heart");\
+\
+heart.innerHTML="\uc0\u55357 \u56471 ";\
+\
+heart.style.left=Math.random()*100+"vw";\
+heart.style.animationDuration=(Math.random()*6+4)+"s";\
+\
+document.body.appendChild(heart);\
+\
+\}\
+\
+\}\
+\
+backgroundHearts();\
+\
+</script>\
+\
+</body>\
+</html>}
